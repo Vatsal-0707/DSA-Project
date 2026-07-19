@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Book Ride</title>
+
+    <link rel="stylesheet" href="booking.css">
+
+</head>
+
+<body>
+
+    <nav>
+
+        <h2>Smart Ride</h2>
+
+        <a href="dashboard.html">⬅ Dashboard</a>
+
+    </nav>
+
+    <div class="container">
+
+        <h1>Book Your Ride</h1>
+
+        <label>Pickup Location</label>
+
+        <select id="pickup">
+
+            <option value="">Select Pickup</option>
+
+            <option>University</option>
+
+            <option>Bus Stand</option>
+
+            <option>Railway Station</option>
+
+            <option>Shopping Mall</option>
+
+            <option>Hospital</option>
+
+        </select>
+
+        <label>Destination</label>
+
+        <select id="destination">
+
+            <option value="">Select Destination</option>
+
+            <option>University</option>
+
+            <option>Bus Stand</option>
+
+            <option>Railway Station</option>
+
+            <option>Shopping Mall</option>
+
+            <option>Hospital</option>
+
+        </select>
+
+        <label>Vehicle</label>
+
+        <select id="vehicle">
+
+            <option>Bike</option>
+
+            <option>Auto</option>
+
+            <option>Car</option>
+
+        </select>
+
+        <button onclick="findRoute()">
+
+            Find Shortest Route
+
+        </button>
+
+        <div id="result">
+
+        </div>
+
+    </div>
+<script src="graph.js"></script>
+<script src="booking.js"></script>
+
+</body>
+
+</html>
